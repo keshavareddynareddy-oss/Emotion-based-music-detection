@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+sqlalchemy
+alembic
+opencv-python>=4.8,<5.0
+numpy
+onnxruntime
+python-jose[cryptography]
+bcrypt
+python-multipart
+requests
+pytest>=8.0,<9.0
+httpx
